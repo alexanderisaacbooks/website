@@ -24,7 +24,6 @@ var SITE = {
   // "Email me when it's out" for one particular book. Delete a line once that
   // book is out and its release email has gone.
   books: {
-    'in-the-system':       { title: 'In The System',       tag: '25716656' },
     'handle-with-caution': { title: 'Handle With Caution', tag: '25716728' }
   }
 };
